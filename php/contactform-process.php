@@ -25,7 +25,7 @@ if (empty($_POST["terms"])) {
     $terms = $_POST["terms"];
 }
 
-$EmailTo = "gujjarhitesh3549@gmail.com";
+$EmailTo = "yourname@domain.com"; // set to the address that should receive messages
 $Subject = "New message from Ayodhya Yatra visitor";
 
 // prepare email body text
@@ -48,7 +48,7 @@ $success = mail($EmailTo, $Subject, $Body, "From:".$email);
 
 // redirect to success page
 if ($success && $errorMSG == ""){
-   echo "success";
+    echo "success";
 }else{
     if($errorMSG == ""){
         echo "Something went wrong :(";
